@@ -1,0 +1,12 @@
+[project]
+name = "tp-workflow-langgraph"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "ipython>=9.14.1",
+    "langchain-core>=1.4.8",
+    "langgraph>=1.2.6",
+    "typing-extensions>=4.15.0",
+]
